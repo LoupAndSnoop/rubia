@@ -1,5 +1,5 @@
 
-if not mods["exotic-space-industries"] then return end
+if not mods["exotic-space-industries"] and not mods["exotic-space-industries-razi"] then return end
 --[[Things we need
 We need this basically everywhere
 ei-copper-mechanical-parts
