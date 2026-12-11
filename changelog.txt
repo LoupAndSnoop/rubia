@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.69.163
-Date: ????
+Date: 2026-12-11
   Changes:
     - Compat with exotic space industries, razi fork.
     - Compat with return inserter.
